@@ -1,4 +1,19 @@
-# TalentTree
+# TalentTree: 포트폴리오 작성 웹 서비스
+
+> 플레이데이터 DE30 과정 팀 프로젝트(2024.05 ~ 2024.06, 4인)입니다. 팀 저장소([pladata-encore/DE30-3nd-3](https://github.com/pladata-encore/DE30-3nd-3))를 커밋 기록과 함께 옮겨 왔습니다.
+
+경력, 학력, 자격증, 프로젝트를 등록하면 개인 포트폴리오 페이지를 만들어 주는 서비스입니다.
+
+**기술:** Java 17, Spring Boot 3.3, Spring Data JPA, Thymeleaf, MariaDB, BCrypt, Swagger
+
+## 내 역할
+- **맡은 일:** 로그인과 회원 기능
+- BCrypt로 비밀번호를 암호화했습니다.
+- 로그인에 여러 번 실패하면 계정을 잠그도록 했습니다.
+- 로그인할 때 세션을 새로 발급해 세션 고정 공격을 막았습니다.
+
+---
+
 ![1](https://github.com/nayoung16/portfolio/assets/102905115/6fd86114-22de-4aa2-b9ff-f5b4744c7065)
 ![2](https://github.com/nayoung16/portfolio/assets/102905115/299445f8-15b1-4f2a-a5e1-aa8cf5cea606)
 ![3](https://github.com/nayoung16/portfolio/assets/102905115/9c65abe9-37c4-4dca-848a-ffd7c35b55c1)
